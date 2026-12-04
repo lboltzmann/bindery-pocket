@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-04T22:57:58.937Z",
+  "exportedAt": "2026-12-04T23:21:23.986Z",
   "books": [
     {
       "title": "100 Tricks to Appear Smart in Meetings",
@@ -1159,6 +1159,26 @@
       "read": false,
       "addedAt": "2026-12-04T22:57:47.156Z",
       "id": "mx9l3p1w33b5mawob34"
+    },
+    {
+      "title": "Isaac Asimov's war",
+      "author": "Gardner R. Dozois",
+      "isbn": "0441373933",
+      "publisher": "Ace Books",
+      "year": "1993",
+      "pages": "256",
+      "genre": "American Science fiction, American War stories, Science fiction",
+      "language": "",
+      "series": "",
+      "seriesNum": "",
+      "description": "",
+      "cover": "https://covers.openlibrary.org/b/id/10290293-L.jpg",
+      "dateStart": "",
+      "dateEnd": "",
+      "status": "unread",
+      "read": false,
+      "addedAt": "2026-12-04T23:15:25.114Z",
+      "id": "mx9l6xj8eai5h6aj18p"
     }
   ]
 }
